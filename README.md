@@ -1,15 +1,15 @@
-# MoneyMind — Projeto Integrador (PI - TDS 2B - Senac)
+# 💵 MoneyMind — Projeto Integrador (PI - TDS 2B - Senac) - **BETA**
 
 Aplicação web desenvolvida em **React + Vite (JavaScript)** com estilização **Tailwind CSS** e modelagem relacional em **SQL**.
 
-## Integrantes
+## 🙎 Integrantes
 - Victor
 - Eduardo
 - Cauã
 - Gustavo
 - Jonathan
 
-## Funcionalidades Principais
+## ⚙️ Funcionalidades Principais
 1. **Tela Inicial de Cadastro:** Configuração de perfil, salário mensal e acoplamento de contas bancárias (simulação Open Finance).
 2. **Início (Dashboard):** Saldo total em conta, valor comprometido, saldo realmente livre, mini-extrato Open Finance e **Metodologia de Semáforo** interativa (Verde com observação de comprometimento, Amarelo de alerta e Vermelho com cortes prioritários e meta de renda extra).
 3. **Kanban de Dívidas:** Quadro interativo com colunas *A Pagar*, *Atrasado*, *Precisa Fazer Extra para Pagar* e *Pago*, com suporte a arrastar e soltar e modal de detalhes (juros, prazo máximo e data de pagamento).
@@ -17,7 +17,7 @@ Aplicação web desenvolvida em **React + Vite (JavaScript)** com estilização 
 5. **Dinheiro Físico (+ Preview WhatsApp):** Registro manual de gastos em espécie com simulação da futura integração via bot de WhatsApp.
 6. **Estudos & Dicas:** Dicas diárias interativas, guia por período do salário no mês, trilha educativa e simulador 50-30-20.
 
-## Como Executar
+## 💻 Como Executar
 ```bash
 npm install
 npm run dev
