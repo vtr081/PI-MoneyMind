@@ -4,10 +4,10 @@ Aplicação web desenvolvida em **React + Vite (JavaScript)** com estilização 
 
 ## 🙎 Integrantes
 - Victor
-- Eduardo
-- Cauã
-- Gustavo
-- Jonathan
+- Pedro eduardo
+- Cauã guilherme
+- Gustavo fernando
+- Jonathan emanuel
 
 ## ⚙️ Funcionalidades Principais
 1. **Tela Inicial de Cadastro:** Configuração de perfil, salário mensal e acoplamento de contas bancárias (simulação Open Finance).
