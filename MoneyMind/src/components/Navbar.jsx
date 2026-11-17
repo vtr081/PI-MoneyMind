@@ -75,7 +75,7 @@ export default function Navbar({
                 </span>
               </div>
               <p className="text-[11px] sm:text-xs text-emerald-200/80 mt-0.5">
-                Gestão financeira jovem
+                Sua gestão em um só lugar
               </p>
             </div>
           </div>

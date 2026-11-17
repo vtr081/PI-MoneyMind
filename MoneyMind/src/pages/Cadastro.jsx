@@ -86,7 +86,7 @@ export default function Cadastro({ onConcluirCadastro }) {
                 Money<span className="text-brand-500">Mind</span>
               </span>
               <span className="text-xs text-emerald-300 font-medium">
-                Educação & Gestão Financeira
+                Toda sua Gestão Financeira em um só lugar
               </span>
             </div>
           </div>
