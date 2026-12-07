@@ -68,6 +68,7 @@ export default function Inicio({
             >
               <div className="w-9 h-9 rounded-lg bg-brand-900 text-white flex items-center justify-center">
                 <Building2 className="w-4 h-4" />
+                <img src="MoneyMind/public/Nubank-Logo.png" alt="" />
               </div>
               <div>
                 <p className="text-xs font-semibold text-slate-500">

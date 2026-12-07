@@ -92,7 +92,7 @@ export default function Cadastro({ onConcluirCadastro }) {
           </div>
 
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider bg-brand-800 text-emerald-200 px-3 py-1 rounded-full border border-brand-700 mb-4">
-            <Sparkles className="w-3.5 h-3.5" /> Feito para quem está começando
+            <Sparkles className="w-3.5 h-3.5" />
           </span>
 
           <h1 className="text-3xl sm:text-4xl font-extrabold leading-tight mb-4">

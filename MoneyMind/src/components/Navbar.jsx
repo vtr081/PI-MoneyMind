@@ -70,9 +70,7 @@ export default function Navbar({
                 <span className="font-extrabold text-lg sm:text-xl tracking-tight leading-none">
                   Money<span className="text-brand-500">Mind</span>
                 </span>
-                <span className="hidden sm:inline-flex items-center gap-1 text-[11px] bg-brand-800 text-emerald-200 px-2 py-0.5 rounded-full border border-brand-700">
-                  <Building2 className="w-3 h-3" /> Open Finance
-                </span>
+                
               </div>
               <p className="text-[11px] sm:text-xs text-emerald-200/80 mt-0.5">
                 Sua gestão em um só lugar
@@ -153,11 +151,8 @@ export default function Navbar({
             ))}
           </div>
 
-          <button
-            onClick={onAbrirModalSql}
-            title="Ver estrutura do Banco SQL"
-            className="p-2 rounded-lg bg-brand-800 hover:bg-brand-700 text-emerald-200 border border-brand-700 transition shrink-0"
-          >
+
+          <button>
             <Database className="w-4 h-4" />
           </button>
 
