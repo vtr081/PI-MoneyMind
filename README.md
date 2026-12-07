@@ -16,6 +16,7 @@ Aplicação web desenvolvida em **React + Vite (JavaScript)** com estilização 
 4. **Área Familiar:** Árvore de gastos compartilhados onde o topo exibe o valor total gasto da família e cada ramo mostra o impacto percentual (`%`) daquele integrante no gráfico total.
 5. **Dinheiro Físico (+ Preview WhatsApp):** Registro manual de gastos em espécie com simulação da futura integração via bot de WhatsApp.
 6. **Estudos & Dicas:** Dicas diárias interativas, guia por período do salário no mês, trilha educativa e simulador 50-30-20.
+7. **AssistenteIA:** IA incrementada ao APP para o usuário retirar duvidas do seu dinheiro e dicas   
 
 ## 💻 Como Executar
 ```bash
